@@ -1,5 +1,5 @@
 import sys
-from stats import count_words, text_from_book, sorted_dictionaries
+from stats import (count_words, text_from_book, sorted_dictionaries)
 
 def get_book_text(filepath):
 	with open(filepath) as f:
@@ -9,7 +9,7 @@ def get_book_text(filepath):
 def main():
 	if len(sys.argv) < 2:
 		print("Usage: python3 main.py <path_to_book>")
-	sys.exit(1)
+		sys.exit(1)
 
 	book_path = sys.argv[1]
 	text = get_book_text(book_path)
@@ -27,4 +27,6 @@ def main():
     			print(f"{item['char']}: {item['num']}")
 			
 	print("============= END ===============")
+
+
 main()
